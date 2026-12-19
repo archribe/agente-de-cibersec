@@ -169,4 +169,4 @@ guardai-dio-agent/
 
 Projeto evoluído a partir do [DIO Agent](https://github.com/digitalinnovationone/dio-agent), no contexto do Bootcamp Santander Cibersegurança — DIO.
 
-Bons estudos e boa análise. 🛡️
+
